@@ -1,0 +1,13 @@
+# Secrets and credentials — never commit
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+
+# Large media stays out of git
+*.mp4
+*.mov
+*.wav
+*.mp3
